@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Analytics · EcoCampus{% endblock %}
+{% block content %}
+<div class="page">
+  <div class="page-header"><div><p class="eyebrow">Insights</p><h1>Analytics</h1></div></div>
+  <div class="chart-grid">
+    <div class="card chart-card wide"><h5>7-Day Fill Trend</h5><canvas id="trendChart"></canvas></div>
+    <div class="card chart-card"><h5>Waste by Block</h5><canvas id="blockChart"></canvas></div>
+    <div class="card chart-card"><h5>Waste by Type</h5><canvas id="typeChart"></canvas></div>
+  </div>
+  <div class="analytics-layout">
+    <div class="card"><h5>Hourly Pattern</h5><div id="heatmap" class="heatmap"></div></div>
+    <div class="card"><h5>Top Fastest-Filling Bins</h5><div id="fastBins"></div></div>
+  </div>
+  <div class="metric-grid"><div class="metric card"><span>Collection efficiency</span><strong id="collectionEfficiency">—</strong></div><div class="metric card"><span>Recycling rate</span><strong id="recyclingRate">—</strong></div></div>
+</div>
+{% endblock %}

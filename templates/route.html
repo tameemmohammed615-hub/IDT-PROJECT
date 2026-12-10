@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Collection Route · EcoCampus{% endblock %}
+{% block content %}
+<div class="page route-page">
+  <div class="page-header"><div><p class="eyebrow">Optimized dispatch</p><h1>Collection Route</h1></div>
+    <div class="route-controls"><label>Urgency threshold: <strong id="thresholdValue">70%</strong></label><input id="thresholdSlider" type="range" min="50" max="95" value="70"><button id="generateRoute" class="btn btn-success">Generate Route</button></div>
+  </div>
+  <div id="routeSummary" class="route-summary"></div>
+  <div class="route-layout">
+    <div class="card route-card"><h5>Ordered Stops</h5><div id="routeStops"></div></div>
+    <div class="card chart-card"><h5>Naive vs Optimized</h5><canvas id="routeChart"></canvas></div>
+  </div>
+</div>
+{% endblock %}

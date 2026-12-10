@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Alerts · EcoCampus{% endblock %}
+{% block content %}
+<div class="page">
+  <div class="page-header"><div><p class="eyebrow">Incident centre</p><h1>Alerts</h1></div>
+    <select id="alertFilter" class="form-select w-auto"><option value="">All types</option><option>OVERFLOW</option><option>LOW_BATTERY</option><option>FAULTY</option></select>
+  </div>
+  <div id="alertList" class="alert-list"></div>
+</div>
+{% endblock %}

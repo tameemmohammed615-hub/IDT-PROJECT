@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Dashboard · EcoCampus{% endblock %}
+{% block content %}
+<div id="dashboardPage" class="page">
+  <div class="page-header"><div><p class="eyebrow">Live overview</p><h1>Waste Operations</h1></div><span id="liveClock" class="live-clock"></span></div>
+  <div id="kpiRow" class="kpi-grid"></div>
+  <div class="toolbar card">
+    <input id="binSearch" class="form-control" placeholder="Search bin code">
+    <select id="blockFilter" class="form-select"><option value="">All blocks</option></select>
+    <select id="typeFilter" class="form-select"><option value="">All waste types</option><option>WET</option><option>DRY</option><option>RECYCLABLE</option><option>E_WASTE</option></select>
+  </div>
+  <div class="dashboard-layout">
+    <div><div id="binGrid" class="bin-grid"><div class="loading"><span class="spinner-border"></span> Loading bins...</div></div></div>
+    <aside class="card alert-feed"><h5>Live Alerts</h5><div id="alertFeed"></div></aside>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="page about-page">
+  <div class="page-header"><div><p class="eyebrow">{{ campus.UNIVERSITY_NAME }}</p><h1>EcoCampus</h1></div></div>
+  <div class="card about-hero">
+    <h2>Smart Waste Segregation & Tracking System</h2>
+    <p class="lead">{{ campus.TAGLINE }}</p>
+    <h3>Problem Statement</h3>
+    <p>Campus waste can become mixed, bins may overflow unnoticed, and collection teams often make unnecessary trips. EcoCampus demonstrates sensor-driven monitoring, timely alerts, optimized collection routes, and data-informed campus sustainability.</p>
+  </div>
+  <div class="about-grid">
+    <section class="card"><h3>Project Team</h3><ul>{% for member in campus.TEAM %}<li>{{ member }}</li>{% endfor %}</ul><p><strong>Project Guide:</strong> {{ campus.GUIDE_NAME }}</p></section>
+    <section class="card"><h3>Technology Stack</h3><ul><li>Python 3.10+ and Flask</li><li>Flask-SQLAlchemy, Flask-Login and SQLite</li><li>HTML5, CSS3, Bootstrap 5 and vanilla JavaScript</li><li>Chart.js and Leaflet.js</li><li>Dijkstra, nearest-neighbour and 2-opt route planning</li></ul></section>
+  </div>
+</div>
+{% endblock %}

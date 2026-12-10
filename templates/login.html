@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="login-page">
+  <section class="login-brand-panel">
+    {% if logo_exists %}<img class="login-reva-logo" src="{{ logo_url }}" alt="{{ campus.UNIVERSITY_NAME }} logo">
+    {% else %}<div class="reva-badge login-reva-badge">REVA UNIVERSITY</div>{% endif %}
+    <div class="login-campus-name">{{ campus.UNIVERSITY_NAME }}</div>
+    <h1>EcoCampus</h1>
+    <p class="login-product">Smart Waste Management</p>
+    <p class="login-tagline">{{ campus.TAGLINE }}</p>
+  </section>
+  <div class="login-card card shadow">
+    <div class="card-body p-4">
+      <div class="text-center mb-4"><div class="login-logo">🌿</div><h2>Welcome back</h2><p class="text-muted">Sign in to campus operations</p></div>
+      {% if error %}<div class="alert alert-danger">{{ error }}</div>{% endif %}
+      <form method="post">
+        <label class="form-label">Email</label>
+        <input class="form-control mb-3" type="email" name="email" required placeholder="admin@eco.com">
+        <label class="form-label">Password</label>
+        <input class="form-control mb-3" type="password" name="password" required placeholder="••••••••">
+        <button class="btn btn-success w-100">Sign In</button>
+      </form>
+      <div class="demo-accounts mt-3 small"><strong>Demo accounts</strong><br>Admin: admin@eco.com / admin123<br>Staff: staff@eco.com / staff123</div>
+    </div>
+  </div>
+</div>
+{% endblock %}

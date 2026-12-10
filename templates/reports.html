@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Reports · EcoCampus{% endblock %}
+{% block content %}
+<div class="page">
+  <div class="page-header"><div><p class="eyebrow">Issue desk</p><h1>Complaints & Reports</h1></div>
+    <select id="complaintFilter" class="form-select w-auto"><option value="">All statuses</option><option>OPEN</option><option>IN_PROGRESS</option><option>RESOLVED</option></select>
+  </div>
+  <div class="card table-card"><div class="table-responsive"><table class="table align-middle"><thead><tr><th>ID</th><th>Block</th><th>Category</th><th>Description</th><th>Status</th><th>Created</th></tr></thead><tbody id="complaintTable"></tbody></table></div></div>
+</div>
+{% endblock %}

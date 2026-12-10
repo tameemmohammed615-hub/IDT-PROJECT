@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Green Score · EcoCampus{% endblock %}
+{% block content %}
+<div class="student-page">
+  <div class="student-header"><div><p class="eyebrow">Community action</p><h1>Green Score</h1></div><a class="btn btn-outline-success" href="{{ url_for('auth.login') if not current_user.is_authenticated else url_for('dashboard') }}">{{ 'Staff/Admin Login' if not current_user.is_authenticated else 'Dashboard' }}</a></div>
+  <div class="student-layout">
+    <div class="card report-card"><h4>Report a Waste Issue</h4><form id="complaintForm">
+      <label class="form-label">Block</label><select id="complaintBlock" class="form-select mb-3" required></select>
+      <label class="form-label">Category</label><select id="complaintCategory" class="form-select mb-3" required><option value="">Choose category</option><option>OVERFLOW</option><option>WRONG_SEGREGATION</option><option>DAMAGED_BIN</option></select>
+      <label class="form-label">Description</label><textarea id="complaintDescription" class="form-control mb-3" maxlength="500" required></textarea>
+      <button class="btn btn-success w-100">Submit Report</button>
+    </form></div>
+    <div class="card leaderboard"><h4>Block Leaderboard</h4><div id="leaderboard"></div></div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Admin · EcoCampus{% endblock %}
+{% block content %}
+<div class="page">
+  <div class="page-header"><div><p class="eyebrow">System control</p><h1>Admin Panel</h1></div>
+    <div><button id="exportCsv" class="btn btn-outline-success">CSV Export</button><button id="resetDemo" class="btn btn-danger">Reset Demo Data</button></div>
+  </div>
+  <div class="admin-grid">
+    <div class="card"><h5>Simulation Speed</h5><div class="speed-options"><button data-speed="1" class="btn btn-outline-success">1×</button><button data-speed="5" class="btn btn-outline-success">5×</button><button data-speed="20" class="btn btn-outline-success">20×</button></div></div>
+    <div class="card"><h5>Fill Demo Bin</h5><select id="demoBin" class="form-select mb-2"></select><button id="fillDemo" class="btn btn-warning">Fill to 95%</button></div>
+  </div>
+  <div class="card mt-3 table-card"><h5>Bins</h5><div class="table-responsive"><table class="table"><thead><tr><th>Code</th><th>Block</th><th>Type</th><th>Fill</th><th>Status</th><th>Battery</th></tr></thead><tbody id="adminBins"></tbody></table></div></div>
+  <div class="card mt-3 table-card"><h5>Staff & Admin Users</h5><div class="table-responsive"><table class="table"><thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Zone</th></tr></thead><tbody id="adminUsers"></tbody></table></div></div>
+</div>
+{% endblock %}
